@@ -4,7 +4,9 @@ This class warps the **ArrayList <JSONData>** class.  For this reason, you can a
 ###### Add method (Overloaded Parameters):
 These functions are overloaded and simply create a new JSONData object in the overloaded contractors.  For this reason.  An example of all the constuctors being used can be found in the following code snippet:
 ```java
-import io.raffi.JSON.JSONArray
+import io.raffi.JSON.JSONData;
+import io.raffi.JSON.JSONArray;
+import io.raffi.JSON.JSONObject;
 
 public class Example {
 
