@@ -35,13 +35,13 @@ public class Example {
         Parser parser = new Parser ( "[true,2,\"test\",{},[]]" );
         JSONArray array = parser.getResult ().getArray ();
 
-        System.out.println ( array.get ( 0 ) );          // Returns a JSONData object and prints "true"
-        System.out.println ( array.getBool ( 0 ) );      // Returns true and prints "true"
-        System.out.println ( array.getInt ( 1 ) );       // Returns 2 and prints "2"
-        System.out.println ( array.getDouble ( 1 ) );    // Returns 2.0 and prints "2.0"
-        System.out.println ( array.getString ( 2 ) );    // Returns "test" and prints "test"
-        System.out.println ( array.getArray ( 4 ) );     // Returns [] and prints "[]"
-        System.out.println ( array.getObject ( 3 ) );    // Returns {} and prints "{}"
+        System.out.println ( array.get ( 0 ) );          // Returns a JSONData object and prints 'true'
+        System.out.println ( array.getBool ( 0 ) );      // Returns true and prints 'true'
+        System.out.println ( array.getInt ( 1 ) );       // Returns 2 and prints '2'
+        System.out.println ( array.getDouble ( 1 ) );    // Returns 2.0 and prints '2.0'
+        System.out.println ( array.getString ( 2 ) );    // Returns 'test' and prints '"test"'
+        System.out.println ( array.getArray ( 4 ) );     // Returns [] and prints '[]'
+        System.out.println ( array.getObject ( 3 ) );    // Returns {} and prints '{}'
     }
 
 }
