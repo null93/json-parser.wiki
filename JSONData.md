@@ -48,6 +48,7 @@ These function return the data in whatever format you want.  If the actual data 
 This class' `toString ()` function is overwritten, so one can easily use this class in a print statement like the following code snippet does:
 ```java
 import io.raffi.JSON.JSONData;
+import io.raffi.JSON.JSONArray;
 
 public class Example {
 
