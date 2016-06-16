@@ -1,1 +1,1 @@
-Welcome to the Java-JSON-Parser wiki!
+Welcome to the Java-JSON-Parser wiki!  Please visit one of pages, found on the right 'Pages' menu, to get information about how to use the packages classes.
