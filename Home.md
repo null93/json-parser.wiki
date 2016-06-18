@@ -1,6 +1,6 @@
 ### Welcome to the Java-JSON-Parser wiki!
 
-Below you will find a table describing some important links relative to this project.
+Below you will find a table describing some important links relative to this project. Please note that this package was developed by using the JSON specifications, that can be found [here](https://tools.ietf.org/html/rfc7159).
 
 | Description | Link |
 | :---------- | :--- |
