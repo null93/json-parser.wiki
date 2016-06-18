@@ -1,1 +1,6 @@
-Welcome to the Java-JSON-Parser wiki!  Please visit one of pages, found on the right 'Pages' menu, to get information about how to use the packages classes.
+### Welcome to the Java-JSON-Parser wiki!
+
+| Description | Link |
+| :---------- | :---|
+| Shows how to build and test project | [Using the Ant build file](https://github.com/rdogg312/Java-JSON-Parser/wiki/Using-the-Ant-build-file)
+| Our wiki describing publicly accessible class functionality | [Wiki page](https://github.com/rdogg312/Java-JSON-Parser/wiki)
