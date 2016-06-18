@@ -56,3 +56,17 @@ public class Example {
 
 }
 ```
+
+###### Chaining the put command
+It is possible to chain the put method, in order to add multiple values into the object in one line.  An example of this functionality can be seen in the code snippet below.
+```java
+import io.raffi.JSONObject;
+
+public class Example {
+
+    public static void main ( String [] args ) {
+        JSONObject array = new JSONObject ().put ( "these", "values" ).put ( "are", "chained!" );
+    }
+
+}
+```
