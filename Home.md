@@ -9,3 +9,4 @@ Below you will find a table describing some important links relative to this pro
 | The outputted JAR file | [JSON.jar](https://github.com/rdogg312/Java-JSON-Parser/raw/master/build/jar/JSON.jar)
 | Project license | [GNU GPL, Version 3] (https://github.com/rdogg312/Java-JSON-Parser/raw/master/LICENSE)
 | JUnit test result directory | [Test Results](https://github.com/rdogg312/Java-JSON-Parser/tree/master/results)
+| Feature requests | [Refer to this issue](https://github.com/rdogg312/Java-JSON-Parser/issues/1)
