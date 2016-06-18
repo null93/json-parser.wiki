@@ -1,5 +1,7 @@
 ### Welcome to the Java-JSON-Parser wiki!
 
+Below you will find a table describing some important links relative to this project.
+
 | Description | Link |
 | :---------- | :--- |
 | Shows how to build and test project | [Using the Ant build file](https://github.com/rdogg312/Java-JSON-Parser/wiki/Using-the-Ant-build-file)
