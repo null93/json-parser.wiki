@@ -79,3 +79,17 @@ public class Example {
 
 } 
 ```
+
+###### Chaining the add command
+It is possible to chain the add method, in order to add multiple values into an array in one line.  An example of this functionality can be seen in the code snippet below.
+```java
+import io.raffi.JSONArray;
+
+public class Example {
+
+    public static void main ( String [] args ) {
+        JSONArray array = new JSONArray ().add ("these").add ("values").add ("are").add ("chained!");
+    }
+
+}
+```
