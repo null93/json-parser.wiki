@@ -8,4 +8,4 @@ Below you will find a table describing some important links relative to this pro
 | Shows how to build and test project | [Using the Ant build file](wiki/Using-the-Ant-build-file)
 | The outputted JAR file | [JSON.jar](build/jar/JSON.jar)
 | Project license | [MIT License](LICENSE.md)
-| Feature requests | #1
+| Feature requests | [Refer to this issue](issues/1)
