@@ -6,6 +6,6 @@ Below you will find a table describing some important links relative to this pro
 | :---------- | :--- |
 | Our wiki describing publicly accessible class functionality | [JSONArray](wiki/Using-the-JSONArray-class) <br> [JSONObject](wiki/Using-the-JSONObject-class) <br> [JSONData](wiki/Using-the-JSONData-class) <br> [Parser](wiki/Using-the-Parser-class)
 | Shows how to build and test project | [Using the Ant build file](wiki/Using-the-Ant-build-file)
-| The outputted JAR file | [JSON.jar](build/jar/JSON.jar)
+| The outputted JAR file | [JSON.jar](build/jar)
 | Project license | [MIT License](LICENSE.md)
 | Feature requests | [Refer to this issue](issues/1)
